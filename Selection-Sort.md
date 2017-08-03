@@ -33,3 +33,8 @@ Find the minimum element in arr[3...4]
 
 Now and place it at beginning of arr[3...4]
 11 12 22 25 64 
+
+**Time Complexity:** O(n2) as there are two nested loops.
+
+**Auxiliary Space:** O(1)
+The good thing about selection sort is it never makes more than O(n) swaps and can be useful when the memory write is a costly operation.
